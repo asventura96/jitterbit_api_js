@@ -1,0 +1,34 @@
+{
+  "name": "jitterbit_api_js",
+  "version": "1.0.0",
+  "description": "API RESTful para gerenciamento e transformação de pedidos desenvolvida em Node.js. Solução para o desafio técnico da Jitterbit.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asventura96/jitterbit_api_js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/asventura96/jitterbit_api_js/issues"
+  },
+  "homepage": "https://github.com/asventura96/jitterbit_api_js#readme",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.0",
+    "sequelize": "^6.37.7",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
